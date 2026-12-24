@@ -164,9 +164,10 @@ If you find an issue or have an idea for improvement, feel free to open an issue
 
 ## 👨‍💻 Developer
 
-**Developed by:** YOUR NAME
+**Developed by:** Apoorva Singh
 
-GitHub: [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
+GitHub: ([https://github.com/apoorw](https://github.com/apoorwa1122))
+
 
 ---
 
