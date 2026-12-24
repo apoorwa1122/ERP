@@ -1,0 +1,577 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusFlow | College ERP</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MAIN APPLICATION -->
+    <div class="app-container">
+
+        <!-- HEADER -->
+        <header class="top-header">
+
+            <div class="header-left">
+
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="brand">
+                    <div class="brand-logo">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="brand-info">
+                        <h2>CampusFlow</h2>
+                        <span>College Management System</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="header-right">
+
+                <div class="header-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="globalSearch"
+                    placeholder="Search anything...">
+                </div>
+
+                <button class="notification-btn" id="notificationBtn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-count">3</span>
+                </button>
+
+                <div class="profile-section" id="profileBtn">
+
+                    <div class="profile-avatar">A</div>
+
+                    <div class="profile-info">
+                        <h4>Alex Johnson</h4>
+                        <span>Student</span>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="sidebar-heading">MAIN MENU</div>
+
+            <nav class="sidebar-nav">
+
+                <a href="#dashboard" class="nav-link active"
+                data-page="dashboard">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="#profile" class="nav-link"
+                data-page="profile">
+                    <i class="fa-solid fa-user"></i>
+                    <span>My Profile</span>
+                </a>
+
+                <a href="#attendance" class="nav-link"
+                data-page="attendance">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Attendance</span>
+                </a>
+
+                <a href="#academics" class="nav-link"
+                data-page="academics">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>Academics</span>
+                </a>
+
+                <a href="#assignments" class="nav-link"
+                data-page="assignments">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <span>Assignments</span>
+                </a>
+
+                <a href="#examinations" class="nav-link"
+                data-page="examinations">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    <span>Examinations</span>
+                </a>
+
+                <a href="#results" class="nav-link"
+                data-page="results">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <span>Results & Grades</span>
+                </a>
+
+                <div class="sidebar-heading">CAMPUS</div>
+
+                <a href="#events" class="nav-link"
+                data-page="events">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <span>Events</span>
+                </a>
+
+                <a href="#library" class="nav-link"
+                data-page="library">
+                    <i class="fa-solid fa-book"></i>
+                    <span>Library</span>
+                </a>
+
+                <a href="#fees" class="nav-link"
+                data-page="fees">
+                    <i class="fa-solid fa-wallet"></i>
+                    <span>Fees & Payments</span>
+                </a>
+
+                <a href="#notices" class="nav-link"
+                data-page="notices">
+                    <i class="fa-solid fa-bullhorn"></i>
+                    <span>Notices</span>
+                </a>
+
+                <a href="#messages" class="nav-link"
+                data-page="messages">
+                    <i class="fa-solid fa-comments"></i>
+                    <span>Messages</span>
+                </a>
+
+                <div class="sidebar-heading">ACCOUNT</div>
+
+                <a href="#settings" class="nav-link"
+                data-page="settings">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+
+                <a href="#logout" class="nav-link"
+                data-page="logout">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Logout</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>CampusFlow ERP</p>
+                <span>Version 1.0.0</span>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content" id="mainContent">
+
+            <section id="dashboardPage">
+
+                <!-- WELCOME SECTION -->
+                <div class="welcome-section">
+
+                    <div>
+                        <p class="welcome-label">STUDENT PORTAL</p>
+
+                        <h1>Hello, Alex <span>👋</span></h1>
+
+                        <p>Welcome back! Here's what's happening today.</p>
+                    </div>
+
+                    <div class="welcome-date">
+                        <i class="fa-regular fa-calendar"></i>
+                        <span id="currentDate">Loading...</span>
+                    </div>
+
+                </div>
+
+
+                <!-- STATISTICS -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon purple">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+
+                        <div>
+                            <p>Attendance</p>
+                            <h2>87.5%</h2>
+                            <span class="stat-positive">Good standing</span>
+                        </div>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-icon orange">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+
+                        <div>
+                            <p>Enrolled Subjects</p>
+                            <h2>06</h2>
+                            <span>Current semester</span>
+                        </div>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            <i class="fa-solid fa-file-circle-check"></i>
+                        </div>
+
+                        <div>
+                            <p>Assignments</p>
+                            <h2>04</h2>
+                            <span>Pending submissions</span>
+                        </div>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+
+                        <div>
+                            <p>Current CGPA</p>
+                            <h2>8.42</h2>
+                            <span>Academic performance</span>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- QUICK ACCESS -->
+                <section class="dashboard-section">
+
+                    <div class="section-header">
+                        <div>
+                            <h2>Quick Access</h2>
+                            <p>Access your important college services</p>
+                        </div>
+
+                        <button class="view-all-btn">View All</button>
+                    </div>
+
+
+                    <div class="quick-access-grid">
+
+                        <div class="access-card purple-card"
+                        data-page="profile">
+                            <div class="access-icon">
+                                <i class="fa-solid fa-user"></i>
+                            </div>
+                            <h3>Profile</h3>
+                            <p>View & edit profile</p>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </div>
+
+
+                        <div class="access-card orange-card"
+                        data-page="events">
+                            <div class="access-icon">
+                                <i class="fa-solid fa-calendar-days"></i>
+                            </div>
+                            <h3>Events</h3>
+                            <p>College events</p>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </div>
+
+
+                        <div class="access-card blue-card"
+                        data-page="academics">
+                            <div class="access-icon">
+                                <i class="fa-solid fa-users"></i>
+                            </div>
+                            <h3>Faculty</h3>
+                            <p>Faculty directory</p>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </div>
+
+
+                        <div class="access-card green-card"
+                        data-page="attendance">
+                            <div class="access-icon">
+                                <i class="fa-solid fa-clipboard-check"></i>
+                            </div>
+                            <h3>Attendance</h3>
+                            <p>Check attendance</p>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </div>
+
+
+                        <div class="access-card pink-card"
+                        data-page="messages">
+                            <div class="access-icon">
+                                <i class="fa-solid fa-comments"></i>
+                            </div>
+                            <h3>Chatbox</h3>
+                            <p>Messages & support</p>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </div>
+
+
+                        <div class="access-card yellow-card"
+                        data-page="results">
+                            <div class="access-icon">
+                                <i class="fa-solid fa-chart-simple"></i>
+                            </div>
+                            <h3>GradeSheet</h3>
+                            <p>View your grades</p>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </div>
+
+
+                        <div class="access-card blue-card"
+                        data-page="library">
+                            <div class="access-icon">
+                                <i class="fa-solid fa-images"></i>
+                            </div>
+                            <h3>Gallery</h3>
+                            <p>Photos & albums</p>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </div>
+
+
+                        <div class="access-card green-card"
+                        data-page="fees">
+                            <div class="access-icon">
+                                <i class="fa-solid fa-indian-rupee-sign"></i>
+                            </div>
+                            <h3>Fees Details</h3>
+                            <p>Payments & history</p>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </div>
+
+
+                        <div class="access-card purple-card"
+                        data-page="notices">
+                            <div class="access-icon">
+                                <i class="fa-solid fa-file-lines"></i>
+                            </div>
+                            <h3>Notices</h3>
+                            <p>Latest updates</p>
+                            <span class="new-badge">NEW</span>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </div>
+
+
+                        <div class="access-card orange-card"
+                        data-page="assignments">
+                            <div class="access-icon">
+                                <i class="fa-solid fa-book"></i>
+                            </div>
+                            <h3>Assignments</h3>
+                            <p>Tasks & submissions</p>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </div>
+
+
+                        <div class="access-card green-card"
+                        data-page="examinations">
+                            <div class="access-icon">
+                                <i class="fa-solid fa-file-circle-check"></i>
+                            </div>
+                            <h3>Exams</h3>
+                            <p>Schedule & results</p>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </div>
+
+
+                        <div class="access-card blue-card"
+                        data-page="library">
+                            <div class="access-icon">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+                            <h3>Library</h3>
+                            <p>Books & resources</p>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- BOTTOM DASHBOARD -->
+                <div class="bottom-grid">
+
+                    <!-- UPCOMING EVENTS -->
+                    <section class="content-card">
+
+                        <div class="section-header">
+                            <h2>Upcoming Events</h2>
+                            <a href="#events" data-page="events">View Calendar</a>
+                        </div>
+
+                        <div class="event-item">
+
+                            <div class="event-date purple-date">
+                                <span>DEC</span>
+                                <h2>26</h2>
+                                <small>Sat</small>
+                            </div>
+
+                            <div class="event-info">
+                                <h3>Annual College Festival</h3>
+                                <p>
+                                    <i class="fa-regular fa-clock"></i>
+                                    10:00 AM - 04:00 PM
+                                </p>
+                                <p>
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    College Auditorium
+                                </p>
+                            </div>
+
+                            <span class="event-status">Upcoming</span>
+
+                        </div>
+
+
+                        <div class="event-item">
+
+                            <div class="event-date orange-date">
+                                <span>DEC</span>
+                                <h2>30</h2>
+                                <small>Wed</small>
+                            </div>
+
+                            <div class="event-info">
+                                <h3>Department Seminar</h3>
+                                <p>
+                                    <i class="fa-regular fa-clock"></i>
+                                    02:00 PM - 04:00 PM
+                                </p>
+                                <p>
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    Seminar Hall
+                                </p>
+                            </div>
+
+                            <span class="event-status">Upcoming</span>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- NOTICES -->
+                    <section class="content-card">
+
+                        <div class="section-header">
+                            <h2>Latest Notices</h2>
+                            <a href="#notices" data-page="notices">View All</a>
+                        </div>
+
+                        <div class="notice-item">
+                            <div class="notice-icon purple">
+                                <i class="fa-solid fa-bullhorn"></i>
+                            </div>
+
+                            <div>
+                                <h3>Examination Form Notice</h3>
+                                <p>New examination form guidelines released.</p>
+                                <span>Recently published</span>
+                            </div>
+                        </div>
+
+
+                        <div class="notice-item">
+                            <div class="notice-icon orange">
+                                <i class="fa-solid fa-calendar"></i>
+                            </div>
+
+                            <div>
+                                <h3>Semester Examination</h3>
+                                <p>Check the tentative examination schedule.</p>
+                                <span>Recently published</span>
+                            </div>
+                        </div>
+
+
+                        <div class="notice-item">
+                            <div class="notice-icon green">
+                                <i class="fa-solid fa-book"></i>
+                            </div>
+
+                            <div>
+                                <h3>Library Update</h3>
+                                <p>New books have been added to the library.</p>
+                                <span>Recently published</span>
+                            </div>
+                        </div>
+
+                    </section>
+
+                </div>
+
+            </section>
+
+
+            <!-- DYNAMIC MODULE PAGE -->
+            <section id="modulePage" class="module-page hidden">
+
+                <div class="module-heading">
+                    <div>
+                        <span>COLLEGE PORTAL</span>
+                        <h1 id="moduleTitle">Module</h1>
+                        <p id="moduleDescription">
+                            Manage your college activities.
+                        </p>
+                    </div>
+
+                    <button id="backDashboard">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        Dashboard
+                    </button>
+                </div>
+
+                <div class="module-placeholder">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <h2 id="placeholderTitle">Module coming soon</h2>
+                    <p>This module will be developed in the next steps.</p>
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="main-footer">
+                <p>© 2026 CampusFlow ERP. All rights reserved.</p>
+                <span>Built for smarter campus management.</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
